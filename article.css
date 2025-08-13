@@ -1,0 +1,283 @@
+*, *::before, *::after{
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+a {
+    color: #090909;
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+main {
+    display: grid;
+    grid-template-areas: 
+        "head"
+        "morepost"
+        "posts";
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 0;
+    margin: 0 auto;
+    /*border: 3px solid red;*/
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    padding-left: 1.5em;
+}
+
+
+.logo-text {
+    font-size: 0.875rem;
+    font-family: "Roboto";
+    font-weight: 900;
+    margin-left: 0.25em;
+    color: #0E0E0E;
+}
+
+.nav-hamburger i {
+    padding-right: 3em;
+    cursor: pointer;
+}
+
+.my-links {
+    display: none;
+    position: absolute;
+    top: 2.8em;
+    right: 0;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    z-index: 1000;
+    padding: 0.5em 0;
+    width: 100%;
+    text-align: center;
+}
+
+.my-links a {
+    text-decoration: none;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #090909;
+    padding: 0.85em 1em;
+    display: block;
+}
+
+.my-links a:hover{
+    background-color: #f2f2f2;
+}
+
+.my-links.open {
+    display: block;
+    
+}
+
+
+.nav-links{
+    display: none;
+    padding-right: 1.5em;
+}
+
+.nav-link{
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    margin: 0.3125em;
+    padding: 0.625em;
+}
+
+.main-article {
+    display: block;
+    margin: 2em;
+    color: #151515;
+    grid-area: head;
+}
+
+.date{
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+.main-article h1 {
+    font-size: 2rem;
+    font-weight: 900;
+    /*letter-spacing: -3em;*/
+    line-height: 1.08;
+}
+
+.sub-header,
+.sub-title,
+.txt-descr, 
+.more p{
+    font-size: 1rem;
+}
+
+.sub-title,
+.more p{
+    font-weight: bolder;
+}
+
+.main-article img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.more {
+    text-align: center;
+    grid-area: morepost;
+}
+
+
+
+.articles {
+    display: grid;
+    gap: 2em;
+    grid-template-columns: 1fr;
+    margin: 2em;
+    grid-area: posts;
+}
+
+.articles img,
+.main-article img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.btns {
+    display: block;
+    margin: 2em 0;
+    text-align: center;
+}
+
+.view-more-btn,
+.view-less-btn {
+    background: none;
+    border: none;
+    margin: 0 auto;
+    cursor: pointer;
+    font-size: 1rem;
+    color: #000000;
+    font-weight: 900;
+    border-bottom: 1px solid black;
+    padding-bottom: 0;
+
+
+}
+
+.date-articles{
+    margin-top: 0;
+    padding-top: 0;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    color: #000000
+}
+
+.articles h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #141414;
+    line-height: 1.08;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.articles p {
+    margin-top: 0;
+    font-size: 1rem;
+    color: #505050;
+    line-height: 1.25;
+    
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0;
+    
+    background-color: #202020;
+    
+}
+
+.foot {
+    padding: 1em;
+}
+
+.foot-txt {
+    font-size: 0.75rem;
+    color: #ECECEC;
+    line-height: 1.08;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    font-weight: bolder;
+}
+
+.copyright {
+    font-size: 0.75rem;
+    color: #D7D7D7;
+    line-height: 1.25;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+@media (min-width: 768px){
+    .logo-text {
+        font-size: 1.25rem;
+    }
+
+    .nav-link,
+    .date {
+        font-size: 1rem;
+    }
+
+    .main {
+        background-color: #FAFAFA;
+    }
+
+    .main-article h1 {
+        font-size: 2.25rem;
+    }
+
+    .sub-title,
+    .more p {
+        font-size: 1.5rem;
+    }
+
+    .txt-descr {
+        font-size: 1.125rem;
+    }
+
+    .txt {
+        margin: 3em;
+    }
+
+    .nav-hamburger {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex;
+    }
+
+    
+
+    .articles {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
